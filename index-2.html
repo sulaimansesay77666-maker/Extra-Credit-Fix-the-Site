@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- H1: Add the viewport meta tag for responsive design. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Connect</h1>
+        <p>Find your next campus experience.</p>
+    </header>
+    <nav>
+        <a href="#events">Events</a>
+        <a href="#signup">Sign Up</a>
+    </nav>
+    <main>
+        <section id="events">
+            <!-- H2: Correct the heading level below. -->
+            <h2>Upcoming Events</h2>
+            <div class="event-list">
+                <article class="event-card">
+                    <h3>Game Night</h3>
+                    <p>Student Union</p>
+                </article>
+                <!-- H3: Create two more article elements using the same class
+                     and structure: Career Workshop (Library) and
+                     STEM Club Meetup (Science Center). -->
+                <article class="event-card">
+                    <h3>Career Workshop</h3>
+                    <p>Library</p>
+                </article>
+                <article class="event-card">
+                    <h3>STEM Club Meetup</h3>
+                    <p>Science Center</p>
+                </article>
+            </div>
+            <!-- H4: Create a button with ID details-button, type button,
+                 and text Show event details. -->
+            <button id="details-button" type="button">Show event details</button>
+            <p id="details" hidden>All events are free for students. Bring your student ID.</p>
+        </section>
+        <section id="signup">
+            <h2>Express Your Interest</h2>
+            <form id="interest-form" novalidate>
+                <!-- H5: Correct the name label association. -->
+                <label for="student-name">Name</label>
+                <input id="student-name" type="text">
+
+                <!-- H6: Create an associated label and email input with ID email. -->
+                <label for="email">Email</label>
+                <input id="email" type="email">
+
+                <!-- H7: Create an associated label and select with ID event.
+                     Include an empty-value prompt and options for all three events.
+                     Use the event names as option values. -->
+                <label for="event">Event</label>
+                <select id="event">
+                    <option value="">Choose an event</option>
+                    <option value="Game Night">Game Night</option>
+                    <option value="Career Workshop">Career Workshop</option>
+                    <option value="STEM Club Meetup">STEM Club Meetup</option>
+                </select>
+
+                <!-- H8: Create a submit button. -->
+                <button type="submit">Submit</button>
+            </form>
+            <!-- H9: Create an empty paragraph with ID message and role status. -->
+            <p id="message" role="status"></p>
+        </section>
+    </main>
+    <footer>Campus Connect | Student activities demo</footer>
+    <script src="script.js"></script>
+</body>
+</html>
